@@ -63,6 +63,7 @@ p {
 
 .hover-popup {
   display: none;
+  color: #222;
 
   position: absolute;
   left: 50%;
